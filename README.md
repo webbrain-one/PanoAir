@@ -1,3 +1,5 @@
+
+
 <h1 align="center">📷 PanoAir: A Panoramic Visual-Inertial SLAM with Cross-Time Real-World UAV Dataset</h1>
 
 
@@ -26,7 +28,7 @@
 | Data Type | Description |
 | --- | --- |
 | **Panoramic images** | Panoramic ERP image sequences at 30 Hz. |
-| **Dual-fisheye images** | ROS1 bag files containing dual-fisheye images at 30 Hz and IMU at 1000 Hz. |
+| **Dual-fisheye images** | ROS1 bag files containing dual-fisheye images at 30 Hz and IMU at 1000 Hz. (Extracted front-fisheye frames are also available in `frame_sequences/fisheyecam/`.) |
 | **Pinhole images** | Undistorted pinhole image sequences at 30 Hz. |
 | **IMU data** | Accelerometer and gyroscope measurements at 1000 Hz. |
 | **RTK ground truth** | RTK ground-truth trajectories at 5 Hz. |
